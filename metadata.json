@@ -1,0 +1,6 @@
+{
+  "name": "钢铁防线 · 坦克大战",
+  "description": "经典2D网页坦克大战游戏，支持单人战役、双人本地合作、可破坏地形与战术道具系统。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
